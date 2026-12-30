@@ -1,0 +1,8 @@
+BYTE POCKET PET 1.1 — iPod Mini 2G físico / Rockbox 4.0
+======================================================
+Plugin ARM, target 21, API 273. No incluye el ejecutable de Windows o Linux ni el firmware.
+Extraé el ZIP y combina su carpeta .rockbox con la existente en la raíz del iPod. Copia únicamente .rockbox/rocks/games/byte_pet.rock. No borres tu carpeta .rockbox ni los archivos de partida. Expulsa el iPod de forma segura. Abre Plugins > Games > byte_pet.
+Rueda: elegir; SELECT: aceptar, saltar o proteger bocado; MENU: volver y guardar/salir desde inicio; PLAY: reloj.
+Byte evoluciona de huevo a rana adulta. Tiene necesidades, alimentación por etapa, luz, sueño, cuidados animados y minijuegos con colisiones. El tiempo fuera del juego se calcula al volver; no ejecuta procesos permanentes. Mantiene partidas 1.0; no se recomienda volver a 1.0 tras guardar en 1.1.
+Versión de prueba: compilado para Rockbox 4.0 oficial, cabecera comprobada, validación de motor y simulador. Falta confirmar en iPod físico.
+Código fuente GPL-2.0-o-posterior: Source/ y COPYING.txt. BUILD.md explica la integración.

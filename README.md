@@ -26,6 +26,12 @@ Este paquete contiene únicamente el plugin ARM para el iPod físico (target 21,
 
 Rueda: elegir; SELECT: aceptar o saltar; MENU: volver y guardar/salir desde inicio; PLAY: reloj. Los controles y el texto del juego están en español.
 
+### Guía ilustrada de instalación
+
+Esta animación muestra el recorrido para el iPod Mini 2G con Rockbox. La prueba física permanece pendiente.
+
+![Guía ilustrada: extraer ZIP ARM, fusionar .rockbox en raíz del iPod Mini 2G, expulsar y abrir Plugins → Games → byte_pet. Prueba física pendiente.](assets/byte-pocket-pet-instalacion.gif)
+
 ## Código y licencia
 
 Código GPL-2.0-or-later ([COPYING](COPYING.txt)). Las fuentes del plugin y sprites propios se encuentran en [Source/](Source/), y la guía de compilación en [BUILD.md](BUILD.md).
